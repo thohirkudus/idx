@@ -1,297 +1,297 @@
 {
   "status": "success",
-  "lastUpdate": "2026-12-08T11:23:53.111Z",
+  "lastUpdate": "2026-12-09T12:05:45.468Z",
   "quoteResponse": {
     "result": [
       {
         "symbol": "BBCA.JK",
-        "regularMarketPrice": 10268,
-        "regularMarketChangePercent": 0.18
+        "regularMarketPrice": 10112,
+        "regularMarketChangePercent": -1.35
       },
       {
         "symbol": "BMRI.JK",
-        "regularMarketPrice": 6785,
-        "regularMarketChangePercent": -0.22
+        "regularMarketPrice": 6788,
+        "regularMarketChangePercent": -0.17
       },
       {
         "symbol": "BBRI.JK",
-        "regularMarketPrice": 4688,
-        "regularMarketChangePercent": 0.82
+        "regularMarketPrice": 4690,
+        "regularMarketChangePercent": 0.86
       },
       {
         "symbol": "BBNI.JK",
-        "regularMarketPrice": 4935,
-        "regularMarketChangePercent": -1.31
+        "regularMarketPrice": 4936,
+        "regularMarketChangePercent": -1.28
       },
       {
         "symbol": "BRIS.JK",
-        "regularMarketPrice": 5034,
-        "regularMarketChangePercent": 0.67
+        "regularMarketPrice": 4939,
+        "regularMarketChangePercent": -1.22
       },
       {
         "symbol": "BBTN.JK",
-        "regularMarketPrice": 4956,
-        "regularMarketChangePercent": -0.88
+        "regularMarketPrice": 5008,
+        "regularMarketChangePercent": 0.15
       },
       {
         "symbol": "TLKM.JK",
-        "regularMarketPrice": 5023,
-        "regularMarketChangePercent": 0.46
+        "regularMarketPrice": 4961,
+        "regularMarketChangePercent": -0.78
       },
       {
         "symbol": "ISAT.JK",
-        "regularMarketPrice": 4958,
-        "regularMarketChangePercent": -0.84
+        "regularMarketPrice": 4980,
+        "regularMarketChangePercent": -0.4
       },
       {
         "symbol": "EXCL.JK",
-        "regularMarketPrice": 5032,
-        "regularMarketChangePercent": 0.64
+        "regularMarketPrice": 5065,
+        "regularMarketChangePercent": 1.3
       },
       {
         "symbol": "TOWR.JK",
-        "regularMarketPrice": 5034,
-        "regularMarketChangePercent": 0.69
+        "regularMarketPrice": 4941,
+        "regularMarketChangePercent": -1.19
       },
       {
         "symbol": "WIFI.JK",
-        "regularMarketPrice": 5077,
-        "regularMarketChangePercent": 1.53
+        "regularMarketPrice": 5074,
+        "regularMarketChangePercent": 1.48
       },
       {
         "symbol": "ANTM.JK",
-        "regularMarketPrice": 4974,
-        "regularMarketChangePercent": -0.53
+        "regularMarketPrice": 4999,
+        "regularMarketChangePercent": -0.03
       },
       {
         "symbol": "INCO.JK",
-        "regularMarketPrice": 5026,
-        "regularMarketChangePercent": 0.52
-      },
-      {
-        "symbol": "TINS.JK",
-        "regularMarketPrice": 5017,
-        "regularMarketChangePercent": 0.34
-      },
-      {
-        "symbol": "PTBA.JK",
-        "regularMarketPrice": 5034,
-        "regularMarketChangePercent": 0.69
-      },
-      {
-        "symbol": "PGAS.JK",
-        "regularMarketPrice": 5058,
-        "regularMarketChangePercent": 1.15
-      },
-      {
-        "symbol": "AKRA.JK",
-        "regularMarketPrice": 5044,
-        "regularMarketChangePercent": 0.87
-      },
-      {
-        "symbol": "AADI.JK",
-        "regularMarketPrice": 5026,
-        "regularMarketChangePercent": 0.51
-      },
-      {
-        "symbol": "ADMR.JK",
-        "regularMarketPrice": 5060,
-        "regularMarketChangePercent": 1.2
-      },
-      {
-        "symbol": "ADRO.JK",
-        "regularMarketPrice": 4983,
-        "regularMarketChangePercent": -0.35
-      },
-      {
-        "symbol": "AMMN.JK",
-        "regularMarketPrice": 5044,
-        "regularMarketChangePercent": 0.88
-      },
-      {
-        "symbol": "BUMI.JK",
-        "regularMarketPrice": 5051,
-        "regularMarketChangePercent": 1.02
-      },
-      {
-        "symbol": "CUAN.JK",
-        "regularMarketPrice": 4946,
-        "regularMarketChangePercent": -1.09
-      },
-      {
-        "symbol": "DEWA.JK",
-        "regularMarketPrice": 4992,
-        "regularMarketChangePercent": -0.16
-      },
-      {
-        "symbol": "ESSA.JK",
-        "regularMarketPrice": 4965,
-        "regularMarketChangePercent": -0.71
-      },
-      {
-        "symbol": "ITMG.JK",
-        "regularMarketPrice": 26312,
-        "regularMarketChangePercent": 1.2
-      },
-      {
-        "symbol": "MBMA.JK",
-        "regularMarketPrice": 5052,
-        "regularMarketChangePercent": 1.04
-      },
-      {
-        "symbol": "MDKA.JK",
-        "regularMarketPrice": 4973,
-        "regularMarketChangePercent": -0.54
-      },
-      {
-        "symbol": "MEDC.JK",
-        "regularMarketPrice": 5014,
-        "regularMarketChangePercent": 0.28
-      },
-      {
-        "symbol": "PGEO.JK",
-        "regularMarketPrice": 4937,
-        "regularMarketChangePercent": -1.26
-      },
-      {
-        "symbol": "UNVR.JK",
-        "regularMarketPrice": 5071,
-        "regularMarketChangePercent": 1.41
-      },
-      {
-        "symbol": "ICBP.JK",
-        "regularMarketPrice": 5020,
-        "regularMarketChangePercent": 0.39
-      },
-      {
-        "symbol": "INDF.JK",
-        "regularMarketPrice": 5060,
-        "regularMarketChangePercent": 1.19
-      },
-      {
-        "symbol": "GGRM.JK",
         "regularMarketPrice": 5012,
         "regularMarketChangePercent": 0.23
       },
       {
-        "symbol": "HMSP.JK",
-        "regularMarketPrice": 5030,
-        "regularMarketChangePercent": 0.59
-      },
-      {
-        "symbol": "AMRT.JK",
-        "regularMarketPrice": 4986,
-        "regularMarketChangePercent": -0.29
-      },
-      {
-        "symbol": "CPIN.JK",
-        "regularMarketPrice": 5008,
-        "regularMarketChangePercent": 0.16
-      },
-      {
-        "symbol": "HRTA.JK",
-        "regularMarketPrice": 5068,
-        "regularMarketChangePercent": 1.36
-      },
-      {
-        "symbol": "JPFA.JK",
-        "regularMarketPrice": 4962,
-        "regularMarketChangePercent": -0.76
-      },
-      {
-        "symbol": "MAPI.JK",
-        "regularMarketPrice": 4989,
-        "regularMarketChangePercent": -0.23
-      },
-      {
-        "symbol": "KLBF.JK",
-        "regularMarketPrice": 4953,
-        "regularMarketChangePercent": -0.94
-      },
-      {
-        "symbol": "KAEF.JK",
-        "regularMarketPrice": 5026,
-        "regularMarketChangePercent": 0.52
-      },
-      {
-        "symbol": "ASII.JK",
-        "regularMarketPrice": 5014,
-        "regularMarketChangePercent": 0.27
-      },
-      {
-        "symbol": "AUTO.JK",
-        "regularMarketPrice": 5034,
-        "regularMarketChangePercent": 0.67
-      },
-      {
-        "symbol": "IMAS.JK",
-        "regularMarketPrice": 5051,
-        "regularMarketChangePercent": 1.02
-      },
-      {
-        "symbol": "UNTR.JK",
-        "regularMarketPrice": 25844,
-        "regularMarketChangePercent": -0.6
-      },
-      {
-        "symbol": "BSDE.JK",
-        "regularMarketPrice": 5051,
-        "regularMarketChangePercent": 1.02
-      },
-      {
-        "symbol": "LPKR.JK",
-        "regularMarketPrice": 4997,
-        "regularMarketChangePercent": -0.06
-      },
-      {
-        "symbol": "PWON.JK",
-        "regularMarketPrice": 5047,
-        "regularMarketChangePercent": 0.94
-      },
-      {
-        "symbol": "GOTO.JK",
-        "regularMarketPrice": 71,
-        "regularMarketChangePercent": -1.24
-      },
-      {
-        "symbol": "BUKA.JK",
-        "regularMarketPrice": 4993,
-        "regularMarketChangePercent": -0.15
-      },
-      {
-        "symbol": "EMTK.JK",
-        "regularMarketPrice": 4956,
-        "regularMarketChangePercent": -0.89
-      },
-      {
-        "symbol": "SCMA.JK",
+        "symbol": "TINS.JK",
         "regularMarketPrice": 5054,
         "regularMarketChangePercent": 1.07
       },
       {
-        "symbol": "SMGR.JK",
-        "regularMarketPrice": 4968,
-        "regularMarketChangePercent": -0.65
+        "symbol": "PTBA.JK",
+        "regularMarketPrice": 4967,
+        "regularMarketChangePercent": -0.66
       },
       {
-        "symbol": "INTP.JK",
-        "regularMarketPrice": 4983,
-        "regularMarketChangePercent": -0.35
+        "symbol": "PGAS.JK",
+        "regularMarketPrice": 4950,
+        "regularMarketChangePercent": -1.01
       },
       {
-        "symbol": "BRPT.JK",
+        "symbol": "AKRA.JK",
+        "regularMarketPrice": 4961,
+        "regularMarketChangePercent": -0.78
+      },
+      {
+        "symbol": "AADI.JK",
+        "regularMarketPrice": 5059,
+        "regularMarketChangePercent": 1.18
+      },
+      {
+        "symbol": "ADMR.JK",
+        "regularMarketPrice": 5040,
+        "regularMarketChangePercent": 0.79
+      },
+      {
+        "symbol": "ADRO.JK",
         "regularMarketPrice": 4964,
         "regularMarketChangePercent": -0.73
       },
       {
+        "symbol": "AMMN.JK",
+        "regularMarketPrice": 4972,
+        "regularMarketChangePercent": -0.57
+      },
+      {
+        "symbol": "BUMI.JK",
+        "regularMarketPrice": 5075,
+        "regularMarketChangePercent": 1.51
+      },
+      {
+        "symbol": "CUAN.JK",
+        "regularMarketPrice": 5023,
+        "regularMarketChangePercent": 0.45
+      },
+      {
+        "symbol": "DEWA.JK",
+        "regularMarketPrice": 5039,
+        "regularMarketChangePercent": 0.77
+      },
+      {
+        "symbol": "ESSA.JK",
+        "regularMarketPrice": 4997,
+        "regularMarketChangePercent": -0.06
+      },
+      {
+        "symbol": "ITMG.JK",
+        "regularMarketPrice": 25753,
+        "regularMarketChangePercent": -0.95
+      },
+      {
+        "symbol": "MBMA.JK",
+        "regularMarketPrice": 4979,
+        "regularMarketChangePercent": -0.43
+      },
+      {
+        "symbol": "MDKA.JK",
+        "regularMarketPrice": 4997,
+        "regularMarketChangePercent": -0.07
+      },
+      {
+        "symbol": "MEDC.JK",
+        "regularMarketPrice": 4944,
+        "regularMarketChangePercent": -1.12
+      },
+      {
+        "symbol": "PGEO.JK",
+        "regularMarketPrice": 5042,
+        "regularMarketChangePercent": 0.83
+      },
+      {
+        "symbol": "UNVR.JK",
+        "regularMarketPrice": 4996,
+        "regularMarketChangePercent": -0.09
+      },
+      {
+        "symbol": "ICBP.JK",
+        "regularMarketPrice": 5044,
+        "regularMarketChangePercent": 0.88
+      },
+      {
+        "symbol": "INDF.JK",
+        "regularMarketPrice": 4976,
+        "regularMarketChangePercent": -0.49
+      },
+      {
+        "symbol": "GGRM.JK",
+        "regularMarketPrice": 5046,
+        "regularMarketChangePercent": 0.92
+      },
+      {
+        "symbol": "HMSP.JK",
+        "regularMarketPrice": 5041,
+        "regularMarketChangePercent": 0.82
+      },
+      {
+        "symbol": "AMRT.JK",
+        "regularMarketPrice": 5035,
+        "regularMarketChangePercent": 0.7
+      },
+      {
+        "symbol": "CPIN.JK",
+        "regularMarketPrice": 4982,
+        "regularMarketChangePercent": -0.36
+      },
+      {
+        "symbol": "HRTA.JK",
+        "regularMarketPrice": 5012,
+        "regularMarketChangePercent": 0.23
+      },
+      {
+        "symbol": "JPFA.JK",
+        "regularMarketPrice": 5023,
+        "regularMarketChangePercent": 0.46
+      },
+      {
+        "symbol": "MAPI.JK",
+        "regularMarketPrice": 4949,
+        "regularMarketChangePercent": -1.02
+      },
+      {
+        "symbol": "KLBF.JK",
+        "regularMarketPrice": 4944,
+        "regularMarketChangePercent": -1.13
+      },
+      {
+        "symbol": "KAEF.JK",
+        "regularMarketPrice": 5033,
+        "regularMarketChangePercent": 0.66
+      },
+      {
+        "symbol": "ASII.JK",
+        "regularMarketPrice": 4949,
+        "regularMarketChangePercent": -1.02
+      },
+      {
+        "symbol": "AUTO.JK",
+        "regularMarketPrice": 5014,
+        "regularMarketChangePercent": 0.28
+      },
+      {
+        "symbol": "IMAS.JK",
+        "regularMarketPrice": 5049,
+        "regularMarketChangePercent": 0.97
+      },
+      {
+        "symbol": "UNTR.JK",
+        "regularMarketPrice": 26296,
+        "regularMarketChangePercent": 1.14
+      },
+      {
+        "symbol": "BSDE.JK",
+        "regularMarketPrice": 4968,
+        "regularMarketChangePercent": -0.64
+      },
+      {
+        "symbol": "LPKR.JK",
+        "regularMarketPrice": 5063,
+        "regularMarketChangePercent": 1.25
+      },
+      {
+        "symbol": "PWON.JK",
+        "regularMarketPrice": 4985,
+        "regularMarketChangePercent": -0.3
+      },
+      {
+        "symbol": "GOTO.JK",
+        "regularMarketPrice": 71,
+        "regularMarketChangePercent": -0.75
+      },
+      {
+        "symbol": "BUKA.JK",
+        "regularMarketPrice": 4971,
+        "regularMarketChangePercent": -0.59
+      },
+      {
+        "symbol": "EMTK.JK",
+        "regularMarketPrice": 4941,
+        "regularMarketChangePercent": -1.18
+      },
+      {
+        "symbol": "SCMA.JK",
+        "regularMarketPrice": 5004,
+        "regularMarketChangePercent": 0.07
+      },
+      {
+        "symbol": "SMGR.JK",
+        "regularMarketPrice": 5048,
+        "regularMarketChangePercent": 0.95
+      },
+      {
+        "symbol": "INTP.JK",
+        "regularMarketPrice": 4959,
+        "regularMarketChangePercent": -0.83
+      },
+      {
+        "symbol": "BRPT.JK",
+        "regularMarketPrice": 4993,
+        "regularMarketChangePercent": -0.15
+      },
+      {
         "symbol": "INKP.JK",
-        "regularMarketPrice": 5027,
-        "regularMarketChangePercent": 0.53
+        "regularMarketPrice": 5022,
+        "regularMarketChangePercent": 0.44
       },
       {
         "symbol": "^JKSE",
         "regularMarketPrice": 7742.5,
-        "regularMarketChangePercent": -0.04
+        "regularMarketChangePercent": -0.89
       }
     ]
   }
